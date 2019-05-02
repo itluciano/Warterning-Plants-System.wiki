@@ -8,5 +8,5 @@
 เราจะมาลง Application Blynk กันครับ
 
 เลือกดาวน์โหลดตาม OS เลยครับ
-[Android](https://play.google.com/store/apps/details?id=cc.blynk)
-[IOS](https://itunes.apple.com/us/app/blynk-control-arduino-raspberry/id808760481?ls=1&mt=8)
+* [Android](https://play.google.com/store/apps/details?id=cc.blynk)
+* [IOS](https://itunes.apple.com/us/app/blynk-control-arduino-raspberry/id808760481?ls=1&mt=8)
