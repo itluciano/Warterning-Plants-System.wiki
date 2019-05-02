@@ -1,16 +1,16 @@
 ##  Screenshort Monitor
-![](/images/monitor.jpg)
+![](https://github.com/itluciano/Warterning-Plants-System/blob/master/images/monitor.jpg)
 
 ## Interface Blynk Pump ON
-![](/images/on.jpg)
+![](https://github.com/itluciano/Warterning-Plants-System/blob/master/images/on.jpg)
 
 ## Interface Blynk Pump OFF
-![](/images/off.jpg)
+![](https://github.com/itluciano/Warterning-Plants-System/blob/master/images/off.jpg)
 
 ## Front View
-![](/images/front.jpg)
+![](https://github.com/itluciano/Warterning-Plants-System/blob/master/images/front.jpg)
 ## Side View
-![](/images/side.jpg)
+![](https://github.com/itluciano/Warterning-Plants-System/blob/master/images/side.jpg)
 
 ## Screenshot Line Notification
-https://drive.google.com/file/d/1fUMGk83Dif1-eyNks9Rxi2A0XH6grQFn/view?usp=sharing
+![](https://github.com/itluciano/Warterning-Plants-System/blob/master/images/notification.jpg)
